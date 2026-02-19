@@ -12,6 +12,8 @@
 ### **Shubbh Rajesh Mewada**
 *ML Engineer · GPU Computing · Reinforcement Learning · RAG Systems*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ShubbhRM.github.io-c8ff00?style=flat-square&logo=github&logoColor=black)](https://ShubbhRM.github.io)
+[![Research](https://img.shields.io/badge/Research-8_Papers_·_105_Citations-c8ff00?style=flat-square&logo=googlescholar&logoColor=black)](https://ShubbhRM.github.io/research)
 [![Profile Views](https://komarev.com/ghpvc/?username=ShubbhRM&color=76b900&style=flat-square&label=Profile+Views)](https://github.com/ShubbhRM)
 [![GitHub followers](https://img.shields.io/github/followers/ShubbhRM?color=76b900&style=flat-square&logo=github)](https://github.com/ShubbhRM?tab=followers)
 
